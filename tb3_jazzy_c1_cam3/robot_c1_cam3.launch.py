@@ -83,6 +83,6 @@ def generate_launch_description():
             package='camera_ros',
             executable='camera_node',
             parameters=[
-                {'width': 320, 'height': 320, 'format': 'BGR888'}],
+                {'width': 400, 'height': 225, 'format': 'BGR888', 'sensor_mode': '2304:1296', 'FrameDurationLimits': '[33333,33333]'}],
             output='screen'),
     ])
