@@ -18,7 +18,7 @@ sudo rosdep init
 rosdep update
 
 # Install ultralytics
-# pip install ultralytics --break-system-packages # --no-deps
+# pip install ultralytics "numpy<2" --break-system-packages
 
 # Clone Rplidar
 rm -rf $HOME/rplidar_ws

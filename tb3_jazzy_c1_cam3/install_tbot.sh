@@ -36,6 +36,7 @@ wget -O install_tbot3.sh https://raw.githubusercontent.com/LaiYanKai/Misc/main/t
 wget -O flash.sh https://raw.githubusercontent.com/LaiYanKai/Misc/main/tb3_jazzy_c1_cam3/flash.sh
 wget -O robot.sh https://raw.githubusercontent.com/LaiYanKai/Misc/main/tb3_jazzy_c1_cam3/robot.sh
 wget -O camera.sh https://raw.githubusercontent.com/LaiYanKai/Misc/main/tb3_jazzy_c1_cam3/camera.sh
+wget -O install_yolowks.sh https://raw.githubusercontent.com/LaiYanKai/Misc/main/tb3_jazzy_c1_cam3/install_yolowks.sh
 
 chmod +x *.sh
 
