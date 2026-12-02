@@ -1,3 +1,5 @@
+#!/bin/bash
+set -exo pipefail
 sudo apt update
 
 # INSTALL TERMINATOR
@@ -29,16 +31,5 @@ echo 'export TURTLEBOT3_MODEL=burger' >> $HOME/.bashrc
 echo 'export ROS_DOMAIN_ID=1' >> $HOME/.bashrc
 source $HOME/.bashrc # this will not work if this script is run with "./". Just cut and paste everything here.
 
-
-# INSTALL ULTRALYTICS
-pip install -U ultralytics "numpy<2" "setuptools<80.0.0" --break-system-packages
-
-
-# CLONE TB3_YOLO
 cd $HOME
-git clone https://github.com/laiyankai/tb3_yolo
-cd $HOME/tb3_yolo
-source /opt/ros/jazzy/setup.bash
-colcon build --symlink-install
-
-nano $HOME/.bashrc
+wget -O install_pc_yolowks.sh https://raw.githubusercontent.com/LaiYanKai/Misc/main/tb3_jazzy_c1_cam3/install_pc_yolowks.sh
