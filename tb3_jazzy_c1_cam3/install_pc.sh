@@ -21,7 +21,7 @@ curl -L -o /tmp/ros2-apt-source.deb "https://github.com/ros-infrastructure/ros-a
 sudo dpkg -i /tmp/ros2-apt-source.deb
 sudo apt update 
 sudo apt upgrade -y
-sudo apt install ros-jazzy-desktop ros-dev-tools python3-pip ros-jazzy-turtlebot3-gazebo ros-jazzy-turtlebot3-teleop ros-jazzy-turtlebot3-cartographer ros-jazzy-nav2-map-server ros-jazzy-nav2-bringup -y
+sudo apt install sshpass ros-jazzy-desktop ros-dev-tools python3-pip ros-jazzy-turtlebot3-gazebo ros-jazzy-turtlebot3-teleop ros-jazzy-turtlebot3-cartographer ros-jazzy-nav2-map-server ros-jazzy-nav2-bringup -y
 sudo rosdep init
 rosdep update
 
@@ -29,7 +29,7 @@ rosdep update
 echo 'source /opt/ros/jazzy/setup.bash' >> $HOME/.bashrc
 echo 'export TURTLEBOT3_MODEL=burger' >> $HOME/.bashrc
 echo 'export ROS_DOMAIN_ID=1' >> $HOME/.bashrc
-source $HOME/.bashrc # this will not work if this script is run with "./". Just cut and paste everything here.
 
 cd $HOME
 wget -O install_pc_yolowks.sh https://raw.githubusercontent.com/LaiYanKai/Misc/main/tb3_jazzy_c1_cam3/install_pc_yolowks.sh
+chmod +x install_pc_yolowks.sh

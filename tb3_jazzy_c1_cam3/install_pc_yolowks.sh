@@ -10,3 +10,5 @@ git clone https://github.com/laiyankai/tb3_yolo
 cd $HOME/tb3_yolo
 source /opt/ros/jazzy/setup.bash
 colcon build --symlink-install
+
+echo 'cd ~/tb3_yolo' >> $HOME/.bashrc
